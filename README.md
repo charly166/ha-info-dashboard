@@ -41,7 +41,7 @@ Unter **Kalender-Info hinzufügen** wählst du zuerst die Art und danach die vor
 
 Das Panel **Info** in der Seitenleiste ordnet die Karten selbst an. Name und Icon änderst du unter **Einstellungen → Geräte & Dienste → HA Info Dashboard → Konfigurieren**.
 
-Möchtest du das Layout selbst bestimmen, gibt es jeden Baustein auch als normale Dashboard-Karte. Die Integration lädt die Karten auf jeder Seite, du musst keine Ressource eintragen. Sie erscheinen in der Kartenauswahl, oder du trägst sie im YAML ein:
+Möchtest du das Layout selbst bestimmen, gibt es jeden Baustein auch als normale Dashboard-Karte. Die Integration lädt die Karten auf jeder Seite, du musst keine Ressource eintragen. Sie erscheinen in der Kartenauswahl („Karte hinzufügen“) mit einer Vorschau mit deinen echten Daten, oder du trägst sie im YAML ein:
 
 | Karte | Inhalt | Optionen |
 |---|---|---|

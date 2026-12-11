@@ -221,7 +221,7 @@ export function registerCards() {
   for (const def of CARDS) {
     defineCard(def);
     if (!w.customCards.some((c) => c.type === def.tag)) {
-      w.customCards.push({ type: def.tag, name: def.name, description: def.description, preview: false } as never);
+      w.customCards.push({ type: def.tag, name: def.name, description: def.description, preview: true } as never);
     }
   }
 
